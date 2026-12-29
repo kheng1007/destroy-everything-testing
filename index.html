@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#121823" />
+    <link rel="icon" href="data:," />
+    <title>Destroy Everything • V2.1</title>
+    <script type="module" crossorigin src="./assets/index-BSKuBq8B.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BFO2Ln2X.css">
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute">
+      <defs>
+        <linearGradient id="steel" x2="0.3" y2="1">
+          <stop stop-color="#fff" />
+          <stop offset=".35" stop-color="#98a6b5" />
+          <stop offset=".53" stop-color="#edf2f9" />
+          <stop offset="1" stop-color="#61687a" />
+        </linearGradient>
+        <symbol id="cog" viewBox="0 0 32 32">
+          <path
+            stroke="#273043"
+            stroke-width=".7"
+            fill="url(#steel)"
+            fill-rule="evenodd"
+            d="M13 1h6l1 3 2 1 3-1 4 4-2 3 1 2 3 1v5l-3 1-1 2 1 3-4 4-3-2-2 1-1 3h-5l-1-3-2-1-3 1-4-4 2-3-1-2-3-1v-5l3-1 1-2-1-3 4-4 3 2 2-1z M9 16a7 7 0 1 0 14 0 7 7 0 1 0-14 0"
+          />
+          <circle
+            cx="16"
+            cy="16"
+            r="9"
+            stroke="#585b64"
+            stroke-width="1"
+            fill="none"
+          />
+        </symbol>
+        <symbol id="bolt" viewBox="0 0 40 48">
+          <path fill="currentColor" d="M31 1 4 27h14l-8 21 27-29H23z" />
+        </symbol>
+      </defs>
+    </svg>
+    <main>
+      <canvas id="sky"></canvas><canvas id="ground"></canvas
+      ><canvas id="game"></canvas><canvas id="effects"></canvas>
+    </main>
+    <header>
+      <div class="panel wallet">
+        <svg><use href="#cog" /></svg>
+        <div><small>SCRAP</small><b id="cash">0</b></div>
+      </div>
+      <div class="panel mission">
+        <b id="num">01</b>
+        <div class="fill">
+          <div class="row">
+            <span id="title">TIMBER DEPOT</span
+            ><small id="zone">ZONE 1/2</small>
+          </div>
+          <div class="track"><i id="progress"></i></div>
+        </div>
+        <b id="pct">0%</b>
+      </div>
+      <nav>
+        <button aria-label="Sound" id="sound" class="panel">
+          <svg viewBox="0 0 24 24">
+            <path fill="currentColor" d="M1 9h5l6-6v18l-6-6H1Z" />
+            <path
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              fill="none"
+              d="M15 8q4 4 0 8m3-11q7 7 0 14"
+            />
+          </svg></button
+        ><button class="panel" id="pause" aria-label="Pause">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <rect x="5" y="4" width="5" height="16" rx="1" />
+            <rect x="14" y="4" width="5" height="16" rx="1" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+    <div id="combo" hidden>
+      <b id="score"></b> COMBO<span id="chain" hidden>CHAIN IMPACT</span>
+    </div>
+    <div id="hint">‹‹ &nbsp; DRAG TO CUT &nbsp; ››</div>
+    <footer>
+      <div class="panel heat">
+        <div class="row"><span>HEAT</span><b id="time">00:45</b></div>
+        <div class="track"><i id="bar"></i></div>
+      </div>
+      <button id="over" aria-label="Overdrive">
+        <div id="ring">
+          <svg><use href="#bolt" /></svg>
+        </div>
+        <b id="meter">OVERDRIVE</b>
+      </button>
+    </footer>
+    <dialog>
+      <div id="report">
+        <small id="job"></small>
+        <h1></h1>
+        <div id="rating"></div>
+        <div id="earn"></div>
+      </div>
+      <div id="garage">
+        <article>
+          <b>MK.I Razor</b>
+          <div class="rig"></div>
+          <button id="razor"></button>
+        </article>
+        <article>
+          <b>MK.II Twin Fang</b>
+          <div class="rig twin"></div>
+          <button id="equip"></button>
+        </article>
+        <small id="status"></small>
+      </div>
+      <section></section>
+      <button id="auto">AUTO OVERDRIVE</button><button id="play">DEPLOY</button
+      ><button id="retry">RESTART</button
+      ><select id="history" aria-label="Replay a previous mission"></select
+      ><button id="reset">RESET SAVE</button>
+    </dialog>
+    <div id="loading">LOADING &nbsp; // &nbsp; YARD</div>
+  </body>
+</html>
