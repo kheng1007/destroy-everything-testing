@@ -8,9 +8,9 @@
     />
     <meta name="theme-color" content="#121823" />
     <link rel="icon" href="data:," />
-    <title>Destroy Everything • V2.5</title>
-    <script type="module" crossorigin src="./assets/index-BEvhDyuh.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DB1VP5Gk.css">
+    <title>Destroy Everything • V2.6</title>
+    <script type="module" crossorigin src="./assets/index-pgBObY9D.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DF-mRFs-.css">
   </head>
   <body>
     <svg width="0" height="0" style="position: absolute">
@@ -86,10 +86,17 @@
     <div id="combo" hidden>
       <b id="score"></b> COMBO<span id="chain" hidden>CHAIN IMPACT</span>
     </div>
-    <div id="hint">‹‹ &nbsp; DRAG TO CUT &nbsp; ››</div>
+    <div id="hint"></div>
+    <div id="dock" hidden>
+      <button id="open-map">Level Map</button
+      ><button id="open-rig">Garage</button
+      ><button id="open-shop">Upgrade</button>
+    </div>
     <footer>
       <div class="panel heat">
-        <div class="row"><span>HEAT</span><b id="time">00:45</b></div>
+        <div class="row">
+          <span>HEAT</span><b id="pace"></b><b id="time">00:45</b>
+        </div>
         <div class="track"><i id="bar"></i></div>
       </div>
       <button id="over" aria-label="Overdrive">
@@ -99,40 +106,7 @@
         <b id="meter">OVERDRIVE</b>
       </button>
     </footer>
-    <dialog>
-      <div id="report">
-        <small id="job"></small>
-        <h1></h1>
-        <div id="rating"></div>
-        <div id="earn"></div>
-      </div>
-      <div id="garage">
-        <article>
-          <b>MK.I Razor</b>
-          <div class="rig"></div>
-          <button id="razor"></button>
-        </article>
-        <article>
-          <b>MK.II Twin Fang</b>
-          <div class="rig twin"></div>
-          <button id="equip"></button>
-        </article>
-        <article>
-          <b>MK.III Crusher</b>
-          <div class="rig crusher"></div>
-          <button id="crusher"></button>
-        </article>
-        <article><b>MK.IV Titan</b><div class="rig titan"></div><button id="titan"></button></article>
-        <article><b>MK.V Reaper</b><div class="rig reaper"></div><button id="reaper"></button></article>
-        <small id="status"></small>
-      </div>
-      <section></section>
-      <button id="assist" hidden>Retry with support hints</button
-      ><button id="auto">AUTO OVERDRIVE</button><button id="play">DEPLOY</button
-      ><button id="retry">RESTART</button
-      ><select id="history" aria-label="Replay a previous mission"></select
-      ><button id="reset">RESET SAVE</button>
-    </dialog>
+    <dialog id="console"><div id="screen"></div></dialog>
     <div id="loading">LOADING &nbsp; // &nbsp; YARD</div>
   </body>
 </html>
